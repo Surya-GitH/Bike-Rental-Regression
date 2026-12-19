@@ -1,0 +1,37 @@
+{
+    "project": "Bike-Sharing Rental Demand Prediction",
+    "target": "cnt",
+    "selected_model": "LightGBM",
+    "best_parameters": {
+        "model__colsample_bytree": 0.8,
+        "model__learning_rate": 0.1,
+        "model__max_depth": -1,
+        "model__n_estimators": 250,
+        "model__num_leaves": 31,
+        "model__subsample": 1.0
+    },
+    "test_metrics": {
+        "MAE": 40.07968658511846,
+        "RMSE": 62.52531445475944,
+        "R2": 0.9195817919003485
+    },
+    "best_cross_validation_RMSE": 72.3376851042389,
+    "training_rows": 13903,
+    "testing_rows": 3476,
+    "feature_columns": [
+        "season",
+        "yr",
+        "mnth",
+        "hr",
+        "holiday",
+        "weekday",
+        "workingday",
+        "weathersit",
+        "temp",
+        "atemp",
+        "hum",
+        "windspeed",
+        "hour_sin",
+        "hour_cos"
+    ]
+}
